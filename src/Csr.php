@@ -49,8 +49,8 @@ class Csr
             $configargs
         );
 
-        $privkey = null;
-        $csr = \openssl_csr_new($dn, $privkey, $configargs, $extraattribs);
+        $privateKey = null;
+        $csr = \openssl_csr_new($dn, $privateKey, $configargs, $extraattribs);
         \openssl_csr_export($csr, $csrString);
 
         return new self($csrString);

@@ -44,13 +44,13 @@ class Certificate extends \setasign\SetaPDF2\Signer\X509\Certificate
             $configargs
         );
 
-        $privkey = null;
-        $csr = \openssl_csr_new($dn, $privkey, $configargs, $extraattribs);
+        $privateKey = null;
+        $csr = \openssl_csr_new($dn, $privateKey, $configargs, $extraattribs);
         \openssl_csr_export($csr, $csrString);
 
-        $certRespource = \openssl_csr_sign($csr, null, $privkey, $days, $configargs, $serial);
+        $certRessource = \openssl_csr_sign($csr, null, $privateKey, $days, $configargs, $serial);
 
-        \openssl_x509_export($certRespource, $certificateString);
+        \openssl_x509_export($certRessource, $certificateString);
 
         return new self($certificateString);
     }
