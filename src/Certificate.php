@@ -8,7 +8,7 @@
 namespace setasign\CloudKmsCsr;
 
 use setasign\SetaPDF2\Signer\Asn1\Element as Asn1Element;
-use setasign\SetaPDF2\Signer\Asn1\Exception;
+use setasign\SetaPDF2\Signer\Asn1\Exception as Asn1Exception;
 
 class Certificate extends \setasign\SetaPDF2\Signer\X509\Certificate
 {
@@ -83,7 +83,7 @@ class Certificate extends \setasign\SetaPDF2\Signer\X509\Certificate
      *
      * @param UpdaterInterface $updater
      * @throws Exception
-     * @throws \SetaPDF_Signer_Asn1_Exception
+     * @throws Asn1Exception
      * @throws \setasign\SetaPDF2\Signer\Exception
      */
     public function update(UpdaterInterface $updater): void
