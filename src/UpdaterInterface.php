@@ -12,14 +12,14 @@ interface UpdaterInterface
     /**
      * Get the digest method.
      *
-     * @return string Possible values are the constants from \SetaPDF_Signer_Digest::SHA_*.
+     * @return string Possible values are the constants from \setasign\SetaPDF2\Signer\Digest::SHA_*.
      */
     public function getDigest(): string;
 
     /**
      * Get the signature algorithm.
      *
-     * @return string Possible values are the constants from \SetaPDF_Signer_Digest::*_ALGORITHM
+     * @return string Possible values are the constants from \setasign\SetaPDF2\Signer\Digest::*_ALGORITHM
      */
     public function getAlgorithm(): string;
 
